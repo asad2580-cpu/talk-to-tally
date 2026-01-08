@@ -10,7 +10,7 @@ from rapidfuzz import process, fuzz  # New: Smart matching library
 warnings.filterwarnings("ignore", message=".*non-text parts.*")
 
 TALLY_URL = "http://localhost:9000"
-GEMINI_KEY = "AIzaSyCGGK_7cU0-33mOzU-L7rgpEUnJdvqvS7M"
+GEMINI_KEY = "AIzaSyBFk9aQX66NXWsZ800ElOmHWfVWUM8_w9k"
 client = genai.Client(api_key=GEMINI_KEY)
 
 # --- NEW: CACHE SYSTEM ---
